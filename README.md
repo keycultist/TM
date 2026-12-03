@@ -16,9 +16,9 @@ A Discord bot that lets server moderators ban and unban players in their Roblox 
 
 - [x] `/ban` command skeleton
 - [x] `/privacy` command
-- [ ] SQLite storage for per-server config
-- [ ] Encryption module for API keys
-- [ ] `/setup` with key validation (`configure`, `status`, `role`, `remove`)
+- [x] SQLite storage for per-server config
+- [x] Encryption module for API keys
+- [x] `/setup` with key validation (`configure`, `status`, `role`, `remove`)
 - [ ] `/ban` connected to Roblox Open Cloud
 - [ ] `/unban`
 - [ ] Ban audit log
