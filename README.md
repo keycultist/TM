@@ -100,4 +100,4 @@ Issues and pull requests are welcome. Please open an issue first to discuss larg
 
 ## License
 
-[LICENSE NAME, e.g. MIT]. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
